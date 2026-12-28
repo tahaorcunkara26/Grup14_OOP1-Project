@@ -1,4 +1,14 @@
 // Yazar: Yasef Berkay Kocabey | Tarih: 2026-12-27
-#include "GradingPolicy.h"
+#ifndef GRADING_POLICY_H
+#define GRADING_POLICY_H
 
-// Soyut sinif; sanal destructor header icinde default olarak tanimlandi.
+#include <string>
+
+// Not ortalamasi ve gecme durumuna gore harf/durum notu ureten soyut sinif
+class GradingPolicy {
+public:
+    virtual ~GradingPolicy() = default;
+    virtual std::string letterFor(double average, bool passed) const = 0;
+};
+
+#endif
