@@ -1,9 +1,16 @@
-﻿// Efe Can Fil - 152120241022 | Grup 14 | 26.12.2026
+/*
+Hazirlayanlar:
+   152120241079-Yasef Berkay Kocabey
+Tarih: Aralik 2026
+*/
 #ifndef PROJECT_H
 #define PROJECT_H
-#include "Assessment.h"
 
-class Project : public Assessment 
+#include "Assessment.h"
+#include <string>
+
+// 100 uzerinden degerlendirilen ve ek bonus puani icerebilen proje sinifi
+class Project : public Assessment
 {
 private:
     double bonusLimit;
@@ -15,4 +22,3 @@ public:
 };
 
 #endif
-
